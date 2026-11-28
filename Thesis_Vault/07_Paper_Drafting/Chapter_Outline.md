@@ -46,3 +46,9 @@ A standard Philippine undergraduate thesis structure. **Check it against the sch
 | 3.6 Evaluation metrics and benchmarking against competitors | [[Risk_Scoring_and_ML]], [[Gap_Analysis_and_Positioning]] |
 | 3.7 Ethical considerations and data privacy | [[Legal_and_Ethical_PH]], [[Privacy_and_Ethics]] |
 | 3.8 Software evaluation (e.g. ISO/IEC 25010) | to be researched |
+
+## Drafts (for team and adviser review)
+
+- 2.3: [[Ch2_Existing_Systems_DRAFT]]
+- 2.4 and 2.6: [[Ch2_Synthesis_and_Research_Gap_DRAFT]]
+- Conceptual framework figure (2.5): in [[System_Concept]]

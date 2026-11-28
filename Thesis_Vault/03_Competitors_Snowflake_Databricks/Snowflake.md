@@ -2,7 +2,7 @@
 type: competitor-research
 title: Snowflake - offerings relevant to anti-fake-booking thesis
 tags: [thesis, competitor, snowflake, entity-resolution, fraud]
-last_updated: 2026-11-15
+last_updated: 2026-11-28
 ---
 # Snowflake (competitor / benchmark)
 
@@ -30,13 +30,21 @@ Legend: [P] fetched primary; [S] search snippet only; [3P] third party. UNVERIFI
 |---|---|---|
 | **Deliveroo** | VERIFIED first-party blog (uses Snowflake since ~2017, scalability) | https://www.snowflake.com/en/blog/deliveroo-supports-rapid-growth-seamless-scalability/ |
 | **DoorDash** | VERIFIED via partner (Sigma story: 30% more queries, constant Snowflake cost) and Snowflake webinar (customer 360, marketing analytics) | https://www.sigmacomputing.com/customer-stories/doordash-logs-a-30-increase-in-queries-while-keeping-the-snowflake-cost-constant-with-sigma ; https://www.snowflake.com/webinar/building-a-customer-360-with-doordash/ |
-| **Instacart** | VERIFIED via Snowflake statement ($28M 2021/2022 spend, cost-optimisation talk) - snippet only | search result, see Sources.md |
-| **Rappi** | WEAK: vendor (Rakam) blog only | https://rakam.io/blog/rappi-case-study-real-time-customer-analytics-on-snowflake/ |
+| **Instacart** | Customer relationship reported, secondary read: [The Register, 2023-08-31](https://www.theregister.com/2023/08/31/snowflake_instacart_payments/) (accessed 2026-11-28) quotes the S-1: payments of about US$13M (2020), $28M (2021), $51M (2022) for cloud data warehousing; it also reports Snowflake's reply giving usage of $28M (2021), $28M (2022), $11M (H1 2023). Payments are not usage. The [S-1](https://www.sec.gov/Archives/edgar/data/1579091/000119312523221345/d55348ds1.htm) loaded but the passage was NOT reached, so the primary text is still unread (a direct download from SEC returned HTTP 403) | see cell |
+| **Rappi** | Vendor-announced: reprints of Snowflake's Colombia announcement say Rappi uses Snowflake as the single source of truth for marketing and transactional data (accessed 2026-11-28). Snowflake's [original release](https://www.snowflake.com/en/news/press-releases/snowflake-launches-in-colombia/) returned HTTP 403. Cite as a 2023 vendor claim | [Estamos en Línea, 2023-12-06](https://www.estamosenlinea.co/2023/12/06/snowflake-entra-oficialmente-al-mercado-colombiano/) ; [Noticias y Respuestas, 2023-12-04](https://noticiasyrespuestas.com/2023/12/04/snowflake-entra-oficialmente-al-mercado-en-colombia-ya-opera-en-19-paises/) ; [Rakam vendor blog](https://rakam.io/blog/rappi-case-study-real-time-customer-analytics-on-snowflake/) (weak) |
 | Grab | No evidence found for Snowflake (Grab verified on Databricks) | - |
 | Wolt | geospatial case study (not requested) | https://snowflake.com/en/customers/all-customers/case-study/wolt |
 No customer story found on fake-order / COD fraud.
 
-## 5. Pricing and access
-- Credit-based (warehouse-seconds), storage separate; third-party figures: Standard ~US$2, Enterprise ~US$3, Business Critical ~US$4 per credit in AWS US-East (region-dependent) [3P]. https://cloudchipr.com/blog/snowflake-pricing . Official pricing page returned 403 - treat as UNVERIFIED until checked.
-- Free trial: 30 days / US$400 credits, no card [3P+snippet]; verify at signup.
-- Student/academic programme: UNVERIFIED.
+## 5. Pricing and access (checked 2026-11-28)
+Official [Service Consumption Table](https://www.snowflake.com/legal-files/CreditConsumptionTable.pdf), effective 2026-11-20, text extracted from the PDF (accessed 2026-11-28). On-demand, per credit, USD:
+
+| Region | Standard | Enterprise | Business Critical |
+|---|---|---|---|
+| AWS US East (N. Virginia) | 2.00 | 3.00 | 4.00 |
+| AWS AP Singapore | 2.50 | 3.70 | 5.00 |
+| Azure Southeast Asia (Singapore) | 2.50 | 3.70 | 5.00 |
+
+- Standard storage, on demand: US$25/TB/month in AWS Singapore (same table); US$23 in AWS US East ([pricing guide](https://www.snowflake.com/pricing/pricing-guide/), accessed 2026-11-28).
+- Free trial: 30 days / US$400 credits - **search summary only** of Snowflake's [trial page](https://www.snowflake.com/en/snowflake-trial/); verify at sign-up.
+- **Student programme: exists.** [Snowflake release, 2025-01-13](https://investors.snowflake.com/news/news-details/2025/Snowflake-Launches-One-Million-Minds--One-Platform-Program-Investing-20-Million-Toward-AI-Upskilling/default.aspx) (accessed 2026-11-28): "providing students with free access to Snowflake software, training materials" and curriculum; ASEAN is among the target markets. The release states no eligibility rules, trial length or credit amount. Current terms are UNVERIFIED (academia pages could not be fetched).

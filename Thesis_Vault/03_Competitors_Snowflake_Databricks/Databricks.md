@@ -2,7 +2,7 @@
 type: competitor-research
 title: Databricks - offerings relevant to anti-fake-booking thesis
 tags: [thesis, competitor, databricks, entity-resolution, fraud]
-last_updated: 2026-11-15
+last_updated: 2026-11-28
 ---
 # Databricks (competitor / benchmark)
 
@@ -45,4 +45,7 @@ No found customer story is specifically about fake bookings / COD fraud.
 ## 6. Pricing and access
 - Pay-as-you-go, per-second billing, billed in **DBUs** (compute) + cloud infra; committed-use discounts via sales; list-price table and calculator are separate pages (rates not retrieved). https://www.databricks.com/product/pricing
 - **Free Edition** (replaced Community Edition in 2025): serverless only, no R/Scala, 1 SQL warehouse 2X-Small, 5 concurrent job tasks, **no online tables, no clean rooms**, 3 apps (auto-stop 24 h), 1 Lakebase project, non-commercial, no SLA, daily quota. https://docs.databricks.com/aws/en/getting-started/free-edition-limitations
-- Free trial with credits exists (amount not retrieved). Academic-email full access claim is community-post only - UNVERIFIED. https://community.databricks.com/t5/databricks-university-alliance/guide-and-best-practices-moving-from-community-edition-to-free/ta-p/129308
+- **Re-checked 2026-11-28** ([limitations page](https://docs.databricks.com/aws/en/getting-started/free-edition-limitations), updated 2026-11-16): the limits above still hold. Also: one active pipeline per pipeline type; one AI Search endpoint (one unit); model serving limited (no GPU endpoints, no provisioned throughput); outbound internet limited to trusted domains; one workspace and one metastore; compute shuts down for the rest of the day (extreme cases: month) when quota is exceeded; inactive accounts may be deleted.
+- **List prices (2026-11-28):** AWS/GCP per-DBU rates NOT retrieved (the [pricing pages](https://www.databricks.com/product/pricing) render them by script). Azure Databricks, Southeast Asia, USD per DBU, from Microsoft's [Retail Prices API](https://prices.azure.com/api/retail/prices?$filter=serviceName%20eq%20%27Azure%20Databricks%27%20and%20armRegionName%20eq%20%27southeastasia%27) (accessed 2026-11-28): Premium Jobs 0.30, All-purpose 0.55, Serverless SQL 0.88, Automated Serverless 0.50, Interactive Serverless 1.00; Standard Jobs 0.15, All-purpose 0.40.
+- **Students:** the [student resources page](https://www.databricks.com/resources/student-resources) (accessed 2026-11-28) lists Free Edition and free Databricks Academy training for University Alliance students; eligibility is not defined there.
+- Free trial: "up to $400 in free usage", two weeks, for business evaluation ([try page](https://www.databricks.com/try-databricks), accessed 2026-11-28). Academic-email full access claim is community-post only - UNVERIFIED. https://community.databricks.com/t5/databricks-university-alliance/guide-and-best-practices-moving-from-community-edition-to-free/ta-p/129308
